@@ -2,6 +2,8 @@
 
 This project aims to create a CPU Temperature Monitoring and Fan Control system. The system involves getting individual CPU core temperatures from the die, implementing a simple proportional fan speed control algorithm to control an external fan using PWM, and displaying the CPU core temperatures on an external display using I2C. This shall be built as a driver with the kernel using Yocto.
 
+![Block_Diagram](https://github.com/user-attachments/assets/e16db7ca-1ae9-4bed-9eec-53333a87e875)
+
 The motivation for this project comes from years of gaming and being frustrated with manufacturer BIOS or drivers not supporting user fan control by fault. Thermal throttling the CPU is always a pain because the manufacturer's fan control algorithm is not good enough or buggy. This will allow users to implement their custom fan control algorithms using this project as a basis and even access data in real time, even on a headless configuration.
 
 # Target Build System
