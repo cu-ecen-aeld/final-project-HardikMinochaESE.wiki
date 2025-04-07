@@ -52,4 +52,4 @@ This is a solo project. Hence no extra team members are involved.
 
 TBD: Include link to shared schedule wiki page below. 
 
-Link: https://github.com/cu-ecen-aeld/final-project-HardikMinochaESE/wiki/Schedule
+Link: https://github.com/cu-ecen-aeld/final-project-HardikMinochaESE/wiki/Project-Schedule
