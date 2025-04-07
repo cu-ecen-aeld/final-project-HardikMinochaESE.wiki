@@ -1,4 +1,3 @@
-# Project Schedule
 
 ## 1. Week-1 (April 7 -April 13)
 
