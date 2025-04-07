@@ -1,16 +1,14 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
 
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+This project aims to create a CPU Temperature Monitoring and Fan Control system. The system involves getting individual CPU core temperatures from the die, implementing a simple proportional fan speed control algorithm to control an external fan using PWM, and displaying the CPU core temperatures on an external display using I2C. This shall be built as a driver with the kernel using Yocto.
 
 # Target Build System
 
-TBD: Mention whether you plan to use buildroot or Yocto.
+The target build system of choice shall be Yocto.
 
 # Hardware Platform
 
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently Supported Hardware.
+The hardware platform of choice is Raspberry Pi 4B because of existing build system support.
 
 TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
 
