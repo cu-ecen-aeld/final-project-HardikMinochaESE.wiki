@@ -2,13 +2,15 @@
 
 This project aims to create a CPU Temperature Monitoring and Fan Control system. The system involves getting individual CPU core temperatures from the die, implementing a simple proportional fan speed control algorithm to control an external fan using PWM, and displaying the CPU core temperatures on an external display using I2C. This shall be built as a driver with the kernel using Yocto.
 
+The motivation for this project comes from years of gaming and being frustrated with manufacturer BIOS or drivers not supporting user fan control by fault. Thermal throttling the CPU is always a pain because the manufacturer's fan control algorithm is not good enough or buggy. This will allow users to implement their custom fan control algorithms using this project as a basis and even access data in real time, even on a headless configuration.
+
 # Target Build System
 
-The target build system of choice shall be Yocto. There is sufficient support from Yocto for raspberry pi 4B to find and build a recipe for the hardware.
+The target build system of choice shall be Yocto. Yocto support for Raspberry Pi 4B exists in the public domain with detailed build steps.
 
 # Hardware Platform
 
-The hardware platform of choice is Raspberry Pi 4B because of existing build system support. Will need to borrow two boards from the department for the project. In addition, would need two I2C-based 16x2 LCD displays, and a Raspberry Pi Fan.
+The hardware platform of choice is Raspberry Pi 4B because of existing Yocto support. Will need to borrow two boards from the department for the project. In addition, two I2C-based 16x2 LCDs and a Raspberry Pi Fan will be required.
 
 # Open Source Projects Used
 
@@ -19,11 +21,11 @@ Open Source Projects used as reference will be as follows:
 
 # Previously Discussed Content
 
-As of now, I only intend to use the Yocto assignment as a basis to build linux image for the RPi 4b hardware.
+I only intend to use the Yocto assignment as a basis to build a Linux image for the RPi 4b hardware.
 
 # New Content
 
-The new content I plan to cover in this assignment is controlling physical GPIOs (from kernel) of the CPU to interface sensors with I2C along with PWM generation.
+The new content I plan to cover in this assignment is controlling physical GPIO PWM generation (from kernel) to interface sensors with I2C.
 
 # Shared Material
 
@@ -35,9 +37,9 @@ TBD: Modify the content below:
 
 Buildroot or Yocto Repository will be hosted at [TBD]
 
-ApplicationX code will be hosted in in a repository at [TBD]
+ApplicationX code will be hosted in a repository at [TBD]
 
-We request X additional repositories for application Y and Z.
+We request X additional repositories for applications Y and Z.
 
 
 ## Team project members:
