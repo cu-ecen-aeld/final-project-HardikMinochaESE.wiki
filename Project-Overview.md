@@ -25,6 +25,14 @@ Open Source Projects used as reference will be as follows:
 
 I only intend to use the Yocto assignment as a basis to build a Linux image for the RPi 4b hardware.
 
+##EDIT: 
+For customizing the Yocto recipe and to get an idea of the template, I used the following:
+1. assignment-5 repository (https://github.com/cu-ecen-aeld/assignment-5-HardikMinochaESE/blob/main/base_external/package/aesd-assignments/aesd-assignments.mk)  to look at the way I had configured the init.d scripts in Buildroot.
+2. Assignment-3-and-later repo (https://github.com/cu-ecen-aeld/assignments-3-and-later-HardikMinochaESE/blob/main/server/aesdsocket-start-stop.sh)
+I used this code to refer to the start-stop scripts using start-stop-daemon to be used by init.d
+3. Assignment-6 Repo (https://github.com/cu-ecen-aeld/assignment-6-HardikMinochaESE/blob/main/meta-aesd/recipes-aesd-assignments/aesd-assignments/aesd-assignments_git.bb)
+I used this aesd-assignments-git.bb file as a template to include my own driver files staged at a separate repo, as a package in my Yocto build.
+
 # New Content
 
 The new content I plan to cover in this assignment is controlling physical GPIO PWM generation (from kernel) to interface sensors with I2C.
@@ -32,14 +40,6 @@ The new content I plan to cover in this assignment is controlling physical GPIO 
 # Shared Material
 
 Will not be using any shared material from previous semesters.
-
-Edit: 
-For customizing the Yocto recipe and to get an idea of the template, I used the following:
-1. assignment-5 repository (https://github.com/cu-ecen-aeld/assignment-5-HardikMinochaESE/blob/main/base_external/package/aesd-assignments/aesd-assignments.mk)  to look at the way I had configured the init.d scripts in Buildroot.
-2. Assignment-3-and-later repo (https://github.com/cu-ecen-aeld/assignments-3-and-later-HardikMinochaESE/blob/main/server/aesdsocket-start-stop.sh)
-I used this code to refer to the start-stop scripts using start-stop-daemon to be used by init.d
-3. Assignment-6 Repo (https://github.com/cu-ecen-aeld/assignment-6-HardikMinochaESE/blob/main/meta-aesd/recipes-aesd-assignments/aesd-assignments/aesd-assignments_git.bb)
-I used this aesd-assignments-git.bb file as a template to include my own driver files staged at a separate repo, as a package in my Yocto build.
 
 # Source Code Organization
 
