@@ -84,3 +84,7 @@ Will work on controlling the Fan using a simple proportional control algorithm u
 ## 4. Buffer Week (April 28 - May 2) 
 
 Fix any remaining integration issues and finalize project documentation.
+
+# Student Video Demos
+My demo is linked at the following page.
+https://github.com/cu-ecen-aeld/final-project-HardikMinochaESE/wiki/Hardik-Minocha-Final-Project-Video
