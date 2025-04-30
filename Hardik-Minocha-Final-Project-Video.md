@@ -4,7 +4,7 @@ Since this was a solo project, all the implementation was done entirely by the a
 
 # Video Outline
 
-Video link at: 
+Video link at: https://www.youtube.com/watch?v=osmMEboeIRA&t=2s&ab_channel=HardikMinocha
 
 The video demonstrates:
 
