@@ -21,7 +21,8 @@ Open Source Projects used as reference will be as follows:
 2. Raspberry Pi GPIO Device Driver Tutorial: https://embetronicx.com/tutorials/linux/device-drivers/gpio-driver-basic-using-raspberry-pi/
 3. Raspberry Pi I2C Device Driver Tutorial: https://embetronicx.com/tutorials/linux/device-drivers/i2c-linux-device-driver-using-raspberry-pi/
 4. Raspberry Pi PWM Driver Tutorial:  https://www.youtube.com/watch?v=Zy_z_9-7734
-   Referred to code at https://github.com/Johannes4Linux/Linux_Driver_Tutorial_legacy/blob/main/06_pwm_driver/pwm_driver.c
+   
+Referred to code at https://github.com/Johannes4Linux/Linux_Driver_Tutorial_legacy/blob/main/06_pwm_driver/pwm_driver.c
 5. Build your own Linux Image for the Raspberry Pi: https://medium.com/nerd-for-tech/build-your-own-linux-image-for-the-raspberry-pi-f61adb799652
 6. i2c-tools Usage for CLI debugging: https://thelinuxcode.com/i2c-linux-utilities/
 
