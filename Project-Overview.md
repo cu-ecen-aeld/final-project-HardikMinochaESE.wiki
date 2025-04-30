@@ -18,8 +18,12 @@ The hardware platform of choice is Raspberry Pi 4B because of existing Yocto sup
 
 Open Source Projects used as reference will be as follows:
 1. Yocto Poky with meta-RaspberryPi
-2. Rasberry Pi GPIO Device Driver Tutorial: https://embetronicx.com/tutorials/linux/device-drivers/gpio-driver-basic-using-raspberry-pi/
-3. Rasberry Pi I2C Device Driver Tutorial: https://embetronicx.com/tutorials/linux/device-drivers/i2c-linux-device-driver-using-raspberry-pi/
+2. Raspberry Pi GPIO Device Driver Tutorial: https://embetronicx.com/tutorials/linux/device-drivers/gpio-driver-basic-using-raspberry-pi/
+3. Raspberry Pi I2C Device Driver Tutorial: https://embetronicx.com/tutorials/linux/device-drivers/i2c-linux-device-driver-using-raspberry-pi/
+4. Raspberry Pi PWM Driver Tutorial:  https://www.youtube.com/watch?v=Zy_z_9-7734
+   Referred to code at https://github.com/Johannes4Linux/Linux_Driver_Tutorial_legacy/blob/main/06_pwm_driver/pwm_driver.c
+5. Build your own Linux Image for the Raspberry Pi: https://medium.com/nerd-for-tech/build-your-own-linux-image-for-the-raspberry-pi-f61adb799652
+6. i2c-tools Usage for CLI debugging: https://thelinuxcode.com/i2c-linux-utilities/
 
 # Previously Discussed Content
 
@@ -28,15 +32,22 @@ For customizing the Yocto recipe and to get an idea of the template, I used the 
 2. Assignment-3-and-later repo (https://github.com/cu-ecen-aeld/assignments-3-and-later-HardikMinochaESE/blob/main/server/aesdsocket-start-stop.sh)
 I used this code to refer to the start-stop scripts using start-stop-daemon to be used by init.d
 3. Assignment-6 Repo (https://github.com/cu-ecen-aeld/assignment-6-HardikMinochaESE/blob/main/meta-aesd/recipes-aesd-assignments/aesd-assignments/aesd-assignments_git.bb)
-I used this aesd-assignments-git.bb file as a template to include my own driver files staged at a separate repo, as a package in my Yocto build.
+I used this aesd-assignments-git.bb file as a template to include my driver files staged at a separate repo, as a package in my Yocto build.
+4. Chat GPT for build issues in Yocto, documentation lookup, and code debugging.
 
 # New Content
 
-The new content I plan to cover in this assignment is controlling physical GPIO PWM generation (from kernel) to interface sensors with I2C.
+The new content I covered in this assignment was controlling external fan speed using PWM, and an I2C-based 16x2 LCD driver.
+
+1. PWM driver uses a sysfs interface to the user space.
+2. 16x2 LCD driver using I2C. This is also connected to the user space using a sysfs interface.
+3. A shell script that creates a bridge between the thermal class and LCD and custom_pwm classes. 
+4. An automated load-unload script that runs at startup to load the necessary drivers and initialize the sysfs hierarchy.
+
 
 # Shared Material
 
-Will not be using any shared material from previous semesters.
+I will not be using any shared material from previous semesters.
 
 # Source Code Organization
 
