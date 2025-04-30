@@ -23,9 +23,6 @@ Open Source Projects used as reference will be as follows:
 
 # Previously Discussed Content
 
-I only intend to use the Yocto assignment as a basis to build a Linux image for the RPi 4b hardware.
-
-## EDIT 
 For customizing the Yocto recipe and to get an idea of the template, I used the following:
 1. assignment-5 repository (https://github.com/cu-ecen-aeld/assignment-5-HardikMinochaESE/blob/main/base_external/package/aesd-assignments/aesd-assignments.mk)  to look at the way I had configured the init.d scripts in Buildroot.
 2. Assignment-3-and-later repo (https://github.com/cu-ecen-aeld/assignments-3-and-later-HardikMinochaESE/blob/main/server/aesdsocket-start-stop.sh)
