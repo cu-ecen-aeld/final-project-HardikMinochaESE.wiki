@@ -35,13 +35,13 @@ Will not be using any shared material from previous semesters.
 
 # Source Code Organization
 
-TBD: Modify the content below:
+Yocto Repository is hosted at:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+https://github.com/cu-ecen-aeld/final-project-HardikMinochaESE
 
-ApplicationX code will be hosted in a repository at [TBD]
+ApplicationX code is be hosted in a repository at:
 
-We request X additional repositories for applications Y and Z.
+https://github.com/HardikMinochaESE/i2c-lcd-driver-final-project
 
 
 ## Team project members:
